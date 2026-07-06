@@ -2,6 +2,8 @@
 
 Visual Object Tagging Tool (VoTT) configuration, annotation parsing, and data prep for computer vision.
 
+* **Target Framework:** `netstandard2.0`
+
 ---
 
 ## 🌐 DiGi Ecosystem
